@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "identifier": "RGVtYW5kU3RheUxpc3Rpbmc6MTQwMjA4MzA2NjE1ODAzNzUzOQ==",
+  "name": "Jerry & Co.| House No. 5| The Pearl Near EON, WTC ",
+  "description": "Welcome to The Pearl —a Qatar-inspired 1BHK that blends modern comfort with subtle Middle Eastern touches. Thoughtfully designed with a warm, elegant feel, the apartment features a fully equipped kitchen, comfortable living space and everything you need for a relaxed stay. Conveniently located near WTC, EON IT Park and Zensar IT Park, it’s ideal for business trips, couples and weekend escapes.",
+  "image": [
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/4b87d0af-69f2-4bb0-9d46-37bd05e9ca0a.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/47eb83cb-ee7e-439e-86c6-c5a408474729.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/eb3efce2-5f56-407f-ba41-989b6ba5cd63.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/4a14bd16-5bf8-48c7-99ee-69a5873d8f65.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/3c104368-1a53-4ef9-adfd-f37752b37c50.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/d903654d-7374-4611-a338-5edcec535a3d.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/10b391c6-2956-4d89-af6b-49ccb71e1638.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1402083066158037539/original/f9c7e992-ee56-4621-87fd-d780680c2eed.jpeg"
+  ],
+  "containsPlace": {
+    "@type": "Accommodation",
+    "occupancy": {
+      "@type": "QuantitativeValue",
+      "value": 1
+    }
+  },
+  "latitude": 18.5524,
+  "longitude": 73.9396,
+  "address": {
+    "addressLocality": "Pune City"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5,
+    "ratingCount": "13"
+  }
+}

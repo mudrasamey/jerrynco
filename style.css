@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Jerry & Co. - Luxury Boutique Stays, Pune
+   Global Stylesheet (style.css)
+   ========================================================================== */
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base Body Styles */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f7f2ed;
+    color: #1c1a17;
+    margin: 0;
+    padding: 0;
+}
+
+/* Typography Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Text Selection */
+::selection {
+    background-color: #c5a059;
+    color: #ffffff;
+}
+
+::-moz-selection {
+    background-color: #c5a059;
+    color: #ffffff;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f7f2ed;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c5a059;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b0795e;
+}
+
+/* Common Interactive Transitions */
+a, button {
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Image Aspect Ratio & Loading Helpers */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Lightbox Modal Animation */
+#lightbox-modal:not(.hidden) {
+    animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

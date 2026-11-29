@@ -1,0 +1,1577 @@
+{
+  "__typename": "MediaTour",
+  "name": "Photo tour",
+  "stops": [
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823282086",
+      "name": "Living room",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NDg5NzMzNDk3NjYyMjIzNDgxNg==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/af729ce8-5245-4cac-b9b4-86f8429ee687.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KDLX3o~B-O~U4:Di~8?bbw"
+            },
+            "tags": null,
+            "imageId": "2793983937"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6MTg2ODkyNzU1Nzk5NTk2MTU5Mw==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/2564396d-7c3b-4178-8bd6-dc1e92fa41fe.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KJKwzg~8%M^%IVRj~ooIV@"
+            },
+            "tags": null,
+            "imageId": "2793983933"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTgxNzQ3MzE0MjI3NjM4OTA1OTQ=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/e28cb1f8-ded5-425e-905d-eb2d6d1a027a.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KLNvr9D%~q~TIV9G_2xua{"
+            },
+            "tags": null,
+            "imageId": "2794015505"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTg1Nzg2NTYwMjE1NzIzOTgzMTk=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/beb39c64-5f03-447a-bd00-37cc1c732dbf.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KTOC.=?ws,-oD*M{?ukCNI"
+            },
+            "tags": null,
+            "imageId": "2794015527"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTY0NTIzNTA1NjkzMjgzODA1MzY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/e2e20e99-5ce1-4d33-b443-02d6efcd12fb.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KVN]%o~UIU?FRit6_2Iqt7"
+            },
+            "tags": null,
+            "imageId": "2794015537"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6MTQ0NDIyMzQ5MTU4NzE0MTEzNQ==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/d064d5eb-8536-4fd5-a70a-67ae32f9ff44.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KQPPPp_N$x%MD*IV?ZNfS7"
+            },
+            "tags": null,
+            "imageId": "2794015557"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTczMjM3MTA2MDU0OTIxODczNTA=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/7415c2cf-aaef-4408-b27f-bb73947469d5.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KON9:k_N?E?FIoIA~UkDM|"
+            },
+            "tags": null,
+            "imageId": "2794015560"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTU5NjkyMzIxOTU2Mjg5NTkxMjQ=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/ed138faa-1479-45a7-a4ac-a59e2ca74008.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KNPPMj_N$b-pD*D*?ESjXB"
+            },
+            "tags": null,
+            "imageId": "2794015598"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTExNTQ3ODkyNDcwNTc5NTE3MzU=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/16a1109d-a2e6-42a8-940c-996aea755d99.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.8511665325824618,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 6903,
+              "originalHeight": 3729
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KUNvr9-m_1~VR*D+%0bcxa"
+            },
+            "tags": null,
+            "imageId": "2794015644"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTQ5MDMxMDQwOTQyNDk5MjQ3NTI=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/7e54edc3-a524-46e6-829d-10ec9011b82d.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.9582289055973267,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4588,
+              "originalHeight": 4788
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KPI}-LXA%N?aNeM|~qjEWA"
+            },
+            "tags": null,
+            "imageId": "2794015653"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6MjQ4Njc4MDM2NDE4MDE5OTk1",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/b7952005-3064-4910-90d5-e912e85ee60d.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KJKwzg~8%M^%IVRj~ooIV@"
+            },
+            "tags": null,
+            "imageId": "2794015667"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTg4MjE4MzU4MjAxNTE1MzQ4NzU=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/6a76cf9a-0f56-4681-883c-3719665a19b0.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6928967090257413,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4253,
+              "originalHeight": 6138
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KSIq}pM_u6%1M_o#tSxaMx"
+            },
+            "tags": null,
+            "imageId": "2794015734"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NTk0NzI2NzA0MzQzMDQ3Mjkx",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/ac3d0b1c-929b-4acf-9c27-44b6128e75f7.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.9582289055973267,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4588,
+              "originalHeight": 4788
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KPI}-LXA%N?aNeM|~qjEWA"
+            },
+            "tags": null,
+            "imageId": "2793983896"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "2 floor mattresses"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Books and reading material"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "TV"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Sound system"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Heating"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Games console"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Patio or balcony"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823287108",
+      "name": "Full kitchen",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTU4MzAyOTc0MzQ5Njk5NjkwMDU=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/6c2c15bc-9164-4f2f-b31d-90d39240ea08.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KIH.A=F5~pxtNGxtM{xsIp"
+            },
+            "tags": null,
+            "imageId": "2794020328"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6MzI5OTUwNzgzOTA5NzIwMTM2Mw==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/04ac16ab-dda0-4d60-a8c9-8f8c2f8dbfb0.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KEEL~YT1_N9abIs:4nM{V?"
+            },
+            "tags": null,
+            "imageId": "2794020360"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTc4NzY0MjQyODU5OTA1NjM3Njg=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/978f1056-a301-4a50-9fc4-2bb105470a03.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KQI#cCyF~qIpM_IUIr?bM|"
+            },
+            "tags": null,
+            "imageId": "2794020352"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTI5NDE4ODYwMDY4MTM4MTA2MTI=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/ef65007c-15d7-477b-8de8-893ad8f502fb.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.500110643947776,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 6779,
+              "originalHeight": 4519
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KMJkcROZ0K~pIpRjNMt7t7"
+            },
+            "tags": null,
+            "imageId": "2794020239"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTMwMzQ1ODgxNTM0MTA0MDM3NDY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/f185c7d9-af59-450c-8aa7-41c4a64562d2.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.499891891891892,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 6937,
+              "originalHeight": 4625
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KOKBBht7xB?wNGV@_1R%Rj"
+            },
+            "tags": null,
+            "imageId": "2794020243"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTY4MDk4MzAyOTExODAxMjM4Nzk=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/9baf15b7-4a34-4704-9242-0ccd1fc6be43.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KYEyVu-=R+_N-;Rj?bWCjr"
+            },
+            "tags": null,
+            "imageId": "2794020241"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "Blender"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Coffee"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Coffee maker"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Cooker"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Cooking basics"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Crockery and cutlery"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Freezer"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Fridge"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Kettle"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Microwave"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Mini fridge"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Rice cooker"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Toaster"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Waste compactor"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Wine glasses"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Breadmaker"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823275854",
+      "name": "Bedroom 1",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTYyNDUxNTg4MTU2ODQ0Mzk1MjA=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/d7090a86-f799-4e8f-a767-cc138be81d32.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KIKe$A8^R$~Wx[jHObyEx]"
+            },
+            "tags": null,
+            "imageId": "2793998020"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NTg2NTcwMjcwNjEwMzU5NjQ2OQ==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/f0261388-5f8f-4720-9b73-71c680b64450.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KVI64O-ren_NIUD$-=xanh"
+            },
+            "tags": null,
+            "imageId": "2793997903"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTMwNDg0MTM5MTUwNDA0ODczOTQ=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/84f2f299-4c9f-4d67-a90c-8cd9ff7b9b3d.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KLLhl1%#x[yX-WM{~XE0E1"
+            },
+            "tags": null,
+            "imageId": "2793997929"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NDEzNTM5NzU5OTEwMjU2Mzc5Nw==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/2b1e2d15-e695-4750-9c85-3d4422d463db.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KQJlZ=WFH=.7a1RP_4baRj"
+            },
+            "tags": null,
+            "imageId": "2793997934"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NDU2MzIxNTk1Nzk1NTE3NzI1MQ==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/72762f7f-a235-4255-8a57-0a53b4b6fc92.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KBMH_R.lt6.m-WMx}]55tS"
+            },
+            "tags": null,
+            "imageId": "2793997938"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NDQ3NDgyMTA3NDc5NjExODYyOA==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/11a380d6-2ca0-4be1-b84a-21bf2b8a827c.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KOLF2J%2oz?^9ZtS_4%2Mx"
+            },
+            "tags": null,
+            "imageId": "2793997941"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "King bed"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Iron"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Essentials"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Clothes storage"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Bed linen"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Extra pillows and blankets"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Hangers"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Room-darkening blinds"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823275855",
+      "name": "Bedroom 2",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTQwMzk2ODc3MDgxNDEwMDQ1MTU=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/1d3997cc-19ca-41c2-a4a1-54bc50066713.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KMH_lQ8wyD?aM_xb9ZJ8oz"
+            },
+            "tags": null,
+            "imageId": "2794000770"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTczNzA1NjA2MTcyMzA1MTYwMzc=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/34da8ba8-b095-41bd-87d7-6005aea0e3e8.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KcN]:xkE0MyXkCR-xtx[%M"
+            },
+            "tags": null,
+            "imageId": "2794000758"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTY1OTU1Mzc4ODUxNTIxMTUxNDY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/378c31ea-30b0-4a23-bd11-b663f3e51399.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KULqUf?Zbx~q%0V@_2MxX9"
+            },
+            "tags": null,
+            "imageId": "2794000774"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6MTEzNzY5MjA2NDIwNTE0MDgw",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/5a6fdb05-7415-46a3-9f30-9b0801d5aee9.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KKL|0p6COt_M_2Ix%Lxao~"
+            },
+            "tags": null,
+            "imageId": "2794000789"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6MjM1MTEwMDE0NDU4NzY4Njk2MQ==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/e71ceb44-0876-4774-b437-76ec59111b14.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KSM%$D.58wovX5M{yFkDf+"
+            },
+            "tags": null,
+            "imageId": "2794000808"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTQzMjgyMDM5MTgyMTI4NzYzMTQ=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/b8e5e933-c228-4873-97b6-d24b13e0a6d8.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KSMj?c%LEL?]kWnn-=DiXQ"
+            },
+            "tags": null,
+            "imageId": "2794000906"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6Mjc2MzIzNDk5MDMxNDM0ODU5MA==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/3315a4e2-9626-45c8-b3b1-c209c1e36bcf.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KbNTwAIq^*?Gay%2.T%1My"
+            },
+            "tags": null,
+            "imageId": "2794000927"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "King bed"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Air conditioning"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Bed linen"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Clothes storage"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Essentials"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Extra pillows and blankets"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Hangers"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Iron"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Room-darkening blinds"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823275857",
+      "name": "Full bathroom 1",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NzM1MzYxODQzNDQxNzY3OTYzNg==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/2fff45f1-9a1a-42b0-a99c-c8b76a146380.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KuJ[kfayRj_NayWBxvWXV@"
+            },
+            "tags": null,
+            "imageId": "2794010675"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTU1MDc5NTYwNzAxMzkwMzAyNzY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/9e429f85-59c1-4201-be64-97a6bdfcd13e.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KYH_l9yDE1~Wx[E2?bM|NG"
+            },
+            "tags": null,
+            "imageId": "2794010679"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6ODUwNzAyMjc3MTYzMDI5NjI0Nw==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/a4cc9f62-4c7f-4e1b-b43e-29d3c1b69c70.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KkI~6*t7Mx_NV[Rj%gofR%"
+            },
+            "tags": null,
+            "imageId": "2794010688"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "Bath"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Body soap"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Cleaning products"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Conditioner"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Hairdryer"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Heating"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Hot water"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Shampoo"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Shower gel"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823275858",
+      "name": "Full bathroom 2",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NjIxOTQyOTQwMzA5NDExMTAyNg==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/2abfa0d9-6619-4dfe-a79b-074e2a2bbaec.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KIC8E*IqE1uPt7%Mx^ozRP"
+            },
+            "tags": null,
+            "imageId": "2794012807"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6Mzc3MTMzOTgxOTY0MDAwNDE4Nw==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/8ab53ca0-230b-4ae1-bee1-227bb1201723.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KeDdeJIADi?wRiM{-;WBM{"
+            },
+            "tags": null,
+            "imageId": "2794012840"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6ODA2NTg4NzE1MTI0NTMzODE5OA==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/c329ead5-2fe3-4273-b016-f5b52175dda6.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KgEzQAgNIV_NWXNHsSbHkW"
+            },
+            "tags": null,
+            "imageId": "2794012844"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTUzNjgyODgyNDQ3MzkyMDEzNTk=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/2477604c-44ce-4c61-8436-d6475bce6937.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KOB;tQE3Q,.TIUxuX9oKof"
+            },
+            "tags": null,
+            "imageId": "2794012853"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "Bath"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Body soap"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Cleaning products"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Conditioner"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Hairdryer"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Heating"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Hot water"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Shampoo"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Shower gel"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823286505",
+      "name": "Balcony 1",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTI2MTExMjk4MTM1NjcxMjYzNzY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/47b6e477-3e98-4e8d-9902-6c53e96961ce.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KgG0waM_NE_4adE0xtRjai"
+            },
+            "tags": null,
+            "imageId": "2794017679"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTI3NDY1NDEyNDc3MjUyOTgyOA==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/19c554bb-43e0-4665-8aa4-2035186fce5c.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KyI=}zs+WC?wt6WBRioJR*"
+            },
+            "tags": null,
+            "imageId": "2793983935"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6Nzk1MDQ4MjYxOTgzNjQxNDQ0",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/50d3b802-864b-4dce-a6c7-c109b645a0b2.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KkF%DMRPWW?wWBRjIoWAV@"
+            },
+            "tags": null,
+            "imageId": "2794017682"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTc4OTU4OTA0MzE3ODEwMzUwMDE=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/a32c609f-e4a9-4938-a18c-e855ca019db6.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KsIiUj?b%M~XxZRjt2oMRj"
+            },
+            "tags": null,
+            "imageId": "2793983939"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTE4MjcwOTU5ODAyNzgwMjU1ODM=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/de858c5c-56cd-47fd-a606-1c9d0c0d07fe.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KsHC+a-=oy_NocV@xaafkD"
+            },
+            "tags": null,
+            "imageId": "2794017685"
+          }
+        }
+      ],
+      "description": null
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823286678",
+      "name": "Balcony 2",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTY5OTMyMDA0NjU3Mjk0ODA3Njg=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/47b6e477-3e98-4e8d-9902-6c53e96961ce.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KgG0waM_NE_4adE0xtRjai"
+            },
+            "tags": null,
+            "imageId": "2794017679"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTg3MjMxNDM5OTAzMzk3Mzc4ODQ=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/19c554bb-43e0-4665-8aa4-2035186fce5c.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KyI=}zs+WC?wt6WBRioJR*"
+            },
+            "tags": null,
+            "imageId": "2793983935"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6ODQzMzE0MjgxNTU2OTUwNjUyNg==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/a32c609f-e4a9-4938-a18c-e855ca019db6.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KsIiUj?b%M~XxZRjt2oMRj"
+            },
+            "tags": null,
+            "imageId": "2793983939"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTYwMjM1NTUwNDU5NjQzMjQyODY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/50d3b802-864b-4dce-a6c7-c109b645a0b2.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KkF%DMRPWW?wWBRjIoWAV@"
+            },
+            "tags": null,
+            "imageId": "2794017682"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6Mjk1MDA2MDQzNjU4Mzc3MDIzNA==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/de858c5c-56cd-47fd-a606-1c9d0c0d07fe.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KsHC+a-=oy_NocV@xaafkD"
+            },
+            "tags": null,
+            "imageId": "2794017685"
+          }
+        }
+      ],
+      "description": null
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823287430",
+      "name": "Laundry area",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTUyMDkxNDE4MjU2MTMzNDA3OTY=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/c4c28266-00f7-4b58-b85d-70722282ad08.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KyI=}zs+WC?wt6WBRioJR*"
+            },
+            "tags": null,
+            "imageId": "2794017680"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6LTE3MTYxOTM2ODkwMTYwMTMyMzg=",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/4c178063-0c97-477b-bc81-6fc5b7162eae.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 0.6666666666666666,
+              "orientation": "PORTRAIT",
+              "originalWidth": 4672,
+              "originalHeight": 7008
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KlJ8*G00xW?bt8t7?axuR+"
+            },
+            "tags": null,
+            "imageId": "2794020839"
+          }
+        }
+      ],
+      "description": {
+        "__typename": "MediaTourStopDescription",
+        "descriptions": [
+          {
+            "__typename": "LocalizedText",
+            "text": "Clothes drying rack"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Iron"
+          },
+          {
+            "__typename": "LocalizedText",
+            "text": "Washing machine"
+          }
+        ]
+      }
+    },
+    {
+      "__typename": "MediaTourStop",
+      "id": "1594261766918845899-space-823287351",
+      "name": "Events room",
+      "items": [
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NTk1NTQ4MTM1NzM5NDU4NjM4Mw==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/6cc7903e-ca82-4e18-a4c8-f1b33521a291.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KaL4vcH;?v%MRkxZxuRQIV"
+            },
+            "tags": null,
+            "imageId": "2794020279"
+          }
+        },
+        {
+          "__typename": "ImageMediaTourItem",
+          "image": {
+            "__typename": "ImageEntity",
+            "altText": null,
+            "id": "SW1hZ2VFbnRpdHk6NzgxNjgzOTgzNzYxODE2NjY2NQ==",
+            "uri": "https://a0.muscache.com/im/pictures/hosting/Hosting-1594261766918845899/original/b65c986b-ca1a-4967-8d72-809fc829285b.jpeg",
+            "caption": null,
+            "assetMetadata": {
+              "__typename": "ImageAssetMetadata",
+              "aspectRatio": 1.5,
+              "orientation": "LANDSCAPE",
+              "originalWidth": 7008,
+              "originalHeight": 4672
+            },
+            "enrichmentData": {
+              "__typename": "ImageEnrichmentData",
+              "blurHash": "KSKBH$_NRj%if-R-?aWAIo"
+            },
+            "tags": null,
+            "imageId": "2794020237"
+          }
+        }
+      ],
+      "description": null
+    }
+  ]
+}
