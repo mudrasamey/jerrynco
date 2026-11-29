@@ -11,7 +11,7 @@
           "value": "www.jerryandco.in"
         }
       ],
-      "destination": "https://jerryandco.in/:path*",
+      "destination": "https://thejerryco.com/:path*",
       "permanent": true
     },
     {

@@ -3,7 +3,7 @@
 # ==========================================================================
 
 # 1. WWW to Non-WWW Redirect
-https://www.jerryandco.in/* https://jerryandco.in/:splat 301!
+https://www.thejerryco.com/* https://thejerryco.com/:splat 301!
 
 # 2. Redirect .html URLs to clean URLs
 /contact.html /contact 301!
