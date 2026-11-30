@@ -9,7 +9,6 @@
  * - The Ninth (House No. 2)
  * - The Nazara (House No. 07)
  * - ĀLAY (House No. 06)
- * - The Avenue (Adore & Co.)
  */
 window.JerryGalleryData = [
   {
