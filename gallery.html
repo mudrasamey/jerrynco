@@ -334,10 +334,16 @@
     </div>
 
     <!-- JavaScript & Dataset -->
-    <script src="gallery-data.js"></script>
-    <script src="components.js"></script>
+    <script src="gallery-data.js?v=20261202"></script>
+    <script src="components.js?v=20261202"></script>
     <script>
         lucide.createIcons();
+
+        const ASSET_VERSION = '20261202';
+        function versionedAsset(url) {
+            if (!url) return url;
+            return url.includes('?') ? url : `${url}?v=${ASSET_VERSION}`;
+        }
 
         let allGalleryItems = window.JerryGalleryData || [];
         let currentStayFilter = 'all';
@@ -404,7 +410,7 @@
                 <figure data-stay="${item.stay}" data-category="${item.category}" onclick="openLightboxIndex(${globalIndex})"
                     class="gallery-card group relative rounded-3xl overflow-hidden bg-sandSoft border border-earthDark/10 shadow-md cursor-pointer flex flex-col hover:shadow-xl transition-all duration-300">
                     <div class="relative aspect-[4/3] overflow-hidden bg-earthDark/10">
-                        <img src="${item.thumb}" alt="${item.title}" loading="lazy"
+                        <img src="${versionedAsset(item.thumb)}" alt="${item.title}" loading="lazy"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-earthDark/85 via-earthDark/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
                         
@@ -571,7 +577,7 @@
             const item = activeFilteredItems[currentLightboxIndex];
             if (!item) return;
 
-            lightboxImg.src = item.src;
+            lightboxImg.src = versionedAsset(item.src);
             lightboxImg.alt = item.title;
             if (lightboxTitle) lightboxTitle.textContent = item.title;
             if (lightboxStayBadge) lightboxStayBadge.textContent = item.stayName || 'Jerry & Co. Residence';
