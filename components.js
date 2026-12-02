@@ -252,7 +252,7 @@
                     aria-label="WhatsApp">
                     <i data-lucide="message-circle" class="w-4 h-4"></i>
                 </a>
-                <a href="mailto:jerrycoboutique@gmail.com"
+                <a href="mailto:jerrycoboutique@.com"
                     class="p-2.5 rounded-full bg-sandSoft hover:bg-goldAccent hover:text-warmStone transition-all text-earthDark"
                     aria-label="Email">
                     <i data-lucide="mail" class="w-4 h-4"></i>
@@ -275,9 +275,9 @@
             <h4 class="font-serif text-lg font-bold mb-4">Pune Locales &amp; Inquiries</h4>
             <p class="text-sm text-earthDark/70 mb-1">Near Near Viman nagar Airport, WTC, EON IT PARK, ZENSAR TECHNOLOGIES, BNY</p>
             <p class="text-xs text-earthDark/50 mb-3">Maharashtra, India</p>
-            <a href="mailto:jerrycoboutique@gmail.com" class="text-xs font-semibold text-earthDark hover:text-goldAccent transition-colors flex items-center gap-1.5 break-all">
+            <a href="mailto:thejerrynco@gmail.com" class="text-xs font-semibold text-earthDark hover:text-goldAccent transition-colors flex items-center gap-1.5 break-all">
                 <i data-lucide="mail" class="w-3.5 h-3.5 text-goldAccent shrink-0"></i>
-                <span>jerrycoboutique@gmail.com</span>
+                <span>thejerrynco@gmail.com</span>
             </a>
         </div>
     </div>

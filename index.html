@@ -954,9 +954,9 @@
                             <div>
                                 <span class="text-xs uppercase tracking-widest text-sandSoft/60 block">Official
                                     Email</span>
-                                <a href="mailto:jerrycoboutique@gmail.com"
+                                <a href="mailto:thejerrynco@gmail.com"
                                     class="font-serif text-lg md:text-xl font-bold hover:text-goldAccent transition-colors break-all">
-                                    jerrycoboutique@gmail.com
+                                    thejerrynco@gmail.com
                                 </a>
                             </div>
                         </div>
@@ -1020,7 +1020,7 @@
                     <h3 class="font-serif text-2xl font-bold mb-4">Direct Inquiry</h3>
                     <p class="text-sm text-sandSoft/80 mb-6">Have a question about our properties or need custom dates?
                         Drop us a message and send an email directly to <strong
-                            class="text-goldAccent">jerrycoboutique@gmail.com</strong>.</p>
+                            class="text-goldAccent">thejerrynco@gmail.com</strong>.</p>
 
                     <form onsubmit="handleContactSubmit(event)" class="space-y-4">
                         <div>
@@ -1105,7 +1105,7 @@
                         </button>
                     </form>
                     <div id="contact-success" class="hidden text-center py-6 text-goldAccent font-serif text-lg">
-                        Thank you! Your inquiry has been routed to jerrycoboutique@gmail.com. We will call or email you
+                        Thank you! Your inquiry has been routed to thejerrynco@gmail.com. We will call or email you
                         shortly.
                     </div>
                 </div>
@@ -1234,7 +1234,7 @@
             if (errEl) errEl.classList.add('hidden');
         }
 
-        // Contact Form Handler - Sends directly to jerrycoboutique@gmail.com with spam filtering
+        // Contact Form Handler - Sends directly to thejerrynco@gmail.com with spam filtering
         async function handleContactSubmit(e) {
             e.preventDefault();
             const form = e.target;
@@ -1291,7 +1291,7 @@
 
             // Asynchronously dispatch to FormSubmit API without opening email client
             try {
-                await fetch('https://formsubmit.co/ajax/jerrycoboutique@gmail.com', {
+                await fetch('https://formsubmit.co/ajax/thejerrynco@gmail.com', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
@@ -1324,7 +1324,7 @@
                         <div>
                             <h4 class="font-serif text-2xl font-bold text-white mb-2">Inquiry Sent Successfully!</h4>
                             <p class="text-sandSoft/90 text-sm max-w-md mx-auto leading-relaxed">
-                                Thank you, <strong class="text-white">${name || 'Guest'}</strong>! Your booking inquiry has been sent directly to <strong class="text-goldAccent">jerrycoboutique@gmail.com</strong>.
+                                Thank you, <strong class="text-white">${name || 'Guest'}</strong>! Your booking inquiry has been sent directly to <strong class="text-goldAccent">thejerrynco@gmail.com</strong>.
                             </p>
                             <p class="text-sandSoft/70 text-xs mt-2">
                                 Our host team will review your dates and get back to you shortly at <span class="text-warmStone font-medium">${email}</span>.

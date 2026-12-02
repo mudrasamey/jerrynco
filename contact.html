@@ -141,8 +141,8 @@
                         <div>
                             <span class="text-xs uppercase tracking-widest text-earthDark/60 block mb-1">Official
                                 Email</span>
-                            <a href="mailto:jerrycoboutique@gmail.com"
-                                class="font-serif text-lg sm:text-xl font-bold text-earthDark hover:text-goldAccent transition-colors break-all">jerrycoboutique@gmail.com</a>
+                            <a href="mailto:thejerrynco@gmail.com"
+                                class="font-serif text-lg sm:text-xl font-bold text-earthDark hover:text-goldAccent transition-colors break-all">thejerrynco@gmail.com</a>
                             <p class="text-xs text-earthDark/56 mt-0.5">Direct reservations &amp; corporate inquiries
                             </p>
                         </div>
@@ -248,7 +248,7 @@
                     Inquiry</span>
                 <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-4">Plan Your Pune Stay</h3>
                 <p class="text-sandSoft/80 text-sm mb-8">
-                    Fill out the form below to email <strong class="text-goldAccent">jerrycoboutique@gmail.com</strong>
+                    Fill out the form below to email <strong class="text-goldAccent">thejerrynco@gmail.com</strong>
                     directly with your stay preferences.
                 </p>
 
@@ -367,7 +367,7 @@
                     <h4 class="font-serif text-2xl sm:text-3xl font-bold text-warmStone">Inquiry Sent Successfully!</h4>
                     <p id="contact-success-desc" class="text-sandSoft/90 text-sm max-w-md mx-auto leading-relaxed">
                         Thank you for reaching out. Your inquiry has been sent directly to <strong
-                            class="text-goldAccent">jerrycoboutique@gmail.com</strong>.
+                            class="text-goldAccent">thejerrynco@gmail.com</strong>.
                     </p>
                     <p class="text-sandSoft/70 text-xs mt-2">
                         Our reservations team will review availability and contact you promptly.
@@ -411,7 +411,7 @@
             if (errEl) errEl.classList.add('hidden');
         }
 
-        // Contact Page Form Handler - Sends directly to jerrycoboutique@gmail.com with spam filtering
+        // Contact Page Form Handler - Sends directly to thejerrynco@gmail.com with spam filtering
         async function handleContactPageSubmit(e) {
             e.preventDefault();
             const form = e.target;
@@ -469,7 +469,7 @@
 
             // Asynchronously dispatch to FormSubmit API
             try {
-                await fetch('https://formsubmit.co/ajax/jerrycoboutique@gmail.com', {
+                await fetch('https://formsubmit.co/ajax/thejerrynco@gmail.com', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
@@ -496,7 +496,7 @@
             const successMsg = document.getElementById('contact-success-msg');
             const descEl = document.getElementById('contact-success-desc');
             if (descEl) {
-                descEl.innerHTML = `Thank you, <strong class="text-warmStone">${name || 'Guest'}</strong>! Your booking inquiry for <strong class="text-goldAccent">${property}</strong> has been sent directly to <strong class="text-goldAccent">jerrycoboutique@gmail.com</strong>.`;
+                descEl.innerHTML = `Thank you, <strong class="text-warmStone">${name || 'Guest'}</strong>! Your booking inquiry for <strong class="text-goldAccent">${property}</strong> has been sent directly to <strong class="text-goldAccent">thejerrynco@gmail.com</strong>.`;
             }
             if (successMsg) successMsg.classList.remove('hidden');
             lucide.createIcons();
